@@ -1,0 +1,16 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="640" rx="32" fill="#0A1020"/>
+  <circle cx="1085" cy="130" r="190" fill="#22C55E" fill-opacity="0.18"/>
+  <circle cx="980" cy="500" r="220" fill="#38BDF8" fill-opacity="0.16"/>
+  <rect x="72" y="78" width="218" height="40" rx="20" fill="#22C55E"/>
+  <text x="104" y="104" fill="#0A1020" font-size="22" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AI APP STARTER</text>
+  <text x="72" y="220" fill="#F8FAFC" font-size="64" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Python AI 应用开发入门</text>
+  <text x="72" y="286" fill="#CBD5E1" font-size="28" font-family="Segoe UI, Arial, sans-serif">周报摘要、FAQ 草稿、工作流设计，让 AI 项目更像真实应用</text>
+  <text x="72" y="350" fill="#94A3B8" font-size="24" font-family="Segoe UI, Arial, sans-serif">适合教学演示 / 直播录制 / 作品集展示</text>
+  <rect x="72" y="418" width="180" height="54" rx="27" fill="#08111F" stroke="#334155"/>
+  <rect x="268" y="418" width="180" height="54" rx="27" fill="#08111F" stroke="#334155"/>
+  <rect x="464" y="418" width="180" height="54" rx="27" fill="#08111F" stroke="#334155"/>
+  <text x="108" y="452" fill="#F8FAFC" font-size="22" font-family="Segoe UI, Arial, sans-serif">离线可跑</text>
+  <text x="304" y="452" fill="#F8FAFC" font-size="22" font-family="Segoe UI, Arial, sans-serif">双工作流</text>
+  <text x="500" y="452" fill="#F8FAFC" font-size="22" font-family="Segoe UI, Arial, sans-serif">易接真模型</text>
+</svg>
